@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,103164,a=>{"use strict";var b=a.i(309682),c=a.i(110163),d=a.i(538463);a.S([b,"createPublicClient,f",0,d,"defineChain,l",0,c,"http,f"])}]);
